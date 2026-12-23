@@ -4,6 +4,7 @@ export const NAV = [
   { key: "workingGroups", href: "/working-groups" },
   { key: "activities", href: "/activities" },
   { key: "events", href: "/events" },
+  { key: "dpp4eu", href: "/dpp4eu" },
   { key: "knowledge", href: "/knowledge-hub" },
   { key: "news", href: "/news" },
   { key: "members", href: "/members" },

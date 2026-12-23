@@ -25,7 +25,9 @@
   --font-sans: var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
 }
 
-html { scroll-behavior: smooth; }
+/* Anchor targets stop below the sticky header (one row, two rows from xl). */
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+@media (min-width: 1280px) { html { scroll-padding-top: 6.5rem; } }
 body {
   background: #ffffff;
   color: var(--ink);

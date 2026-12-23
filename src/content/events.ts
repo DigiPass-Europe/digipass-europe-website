@@ -27,17 +27,6 @@ export const events: AssociationEvent[] = [
     pricing: { members: 0, nonMembers: 190 }, workingGroups: ["wg2", "wg10"], illustrative: true,
   },
   {
-    slug: "european-dpp-conference-2027", type: "conference",
-    title: L("European DPP Conference 2027", "Conférence européenne du DPP 2027"),
-    summary: L("The annual flagship event of DigiPass:Europe: policy, technology, industry demonstrations and the Innovation Awards.", "L’événement phare annuel de DigiPass:Europe : politique, technologie, démonstrations industrielles et prix de l’innovation."),
-    description: L("Two days bringing together European institutions, standards bodies, industry, research and technology providers. Keynotes, policy panels, technical tracks, a demonstrator hall run by WG10, working-group meetings and the first European DPP Innovation Awards ceremony.", "Deux jours réunissant institutions européennes, organismes de normalisation, industrie, recherche et fournisseurs. Plénières, panels politiques, sessions techniques, hall des démonstrateurs animé par le WG10, réunions des groupes de travail et première cérémonie des prix européens de l’innovation DPP."),
-    start: "2027-06-15T09:00:00+02:00", end: "2027-06-16T17:00:00+02:00",
-    location: L("Vienna, Austria", "Vienne, Autriche"), online: false,
-    speakers: [SPK("[Keynote to be announced]", "European institution", "Institution européenne"), SPK("[Keynote to be announced]", "Industry", "Industrie")],
-    audience: L("All DPP stakeholders", "Toutes les parties prenantes du DPP"),
-    pricing: { members: 290, nonMembers: 590 }, workingGroups: ["wg1", "wg2", "wg3", "wg4", "wg5", "wg6", "wg7", "wg8", "wg9", "wg10"], illustrative: true,
-  },
-  {
     slug: "roundtable-recyclers-data-access", type: "roundtable",
     title: L("Policy roundtable: data access for recyclers and refurbishers", "Table ronde : accès aux données pour les recycleurs et reconditionneurs"),
     summary: L("WG1 and WG6 convene industry and institutions on who may read what, and when.", "Les WG1 et WG6 réunissent industrie et institutions sur qui peut lire quoi, et quand."),

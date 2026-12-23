@@ -181,9 +181,7 @@ export default async function Dpp4euPage({ params }: { params: Promise<{ locale:
       <header className="relative overflow-hidden bg-[#071a3d] text-white">
         <div className="container-x grid items-center gap-12 py-20 lg:grid-cols-12 lg:py-28">
           <div className="lg:col-span-7">
-            <div className="mb-8 inline-block rounded-lg bg-white px-5 py-4">
-              <Image src="/dpp4eu/logos/dpp4eu.png" alt="DPP4EU" width={1687} height={654} preload sizes="260px" className="h-auto w-52 sm:w-64" />
-            </div>
+            <Image src="/dpp4eu/logos/dpp4eu-transparent.png" alt="DPP4EU" width={1687} height={655} preload sizes="300px" className="mb-9 h-auto w-60 sm:w-72" />
             <p className="text-[15px] font-semibold text-[#7fdcef]">{c.eyebrow}</p>
             <h1 className="mt-4 text-5xl font-bold tracking-tight sm:text-7xl">DPP4EU <span className="text-[#39c6e3]">2027</span></h1>
             <p className="mt-4 text-2xl font-semibold sm:text-3xl">{c.subtitle}</p>

@@ -14,8 +14,8 @@ export const demoWgs: Record<Exclude<Role, "visitor">, { id: string; role: "part
   admin: [{ id: "wg1", role: "participant" }],
 };
 export const demoRegistrations: Record<Exclude<Role, "visitor">, string[]> = {
-  member: ["webinar-espr-delegated-acts-what-changes-in-2027"], "wg-chair": ["workshop-interoperability-identifiers-and-resolvers", "european-dpp-conference-2027"],
-  "org-admin": ["european-dpp-conference-2027"], admin: ["european-dpp-conference-2027", "roundtable-recyclers-data-access"],
+  member: ["webinar-espr-delegated-acts-what-changes-in-2027"], "wg-chair": ["workshop-interoperability-identifiers-and-resolvers"],
+  "org-admin": [], admin: ["roundtable-recyclers-data-access"],
 };
 export const demoApplications = [
   { id: "APP-2026-031", applicant: "[Applicant A]", org: "[Machinery SME, CZ]", tier: "sme-small", submitted: "2026-11-02", endorsements: 2, boardEndorsement: true, status: "ready" },
